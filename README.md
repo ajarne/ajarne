@@ -4,7 +4,7 @@ I'm a Computer Engineering student at Universitat Pompeu Fabra and an independen
 
 | Project | A question it answers |
 | --- | --- |
-| [Prediction market replay](https://github.com/ajarne/prediction-market-replay) | An election contract looks 4.7 cents cheap. How much of that is actionable? |
+| [SIG Predictions Cup trading bot](https://github.com/ajarne/sig-predictions-cup-bot) | From order books to orders: when is an election contract mispriced, and how much should the bot trade? [Walk through one quote.](https://github.com/ajarne/prediction-market-replay) |
 | [Pairs trading research](https://github.com/ajarne/pairs-trading-research) | Do pairs picked on historical prices still earn a return after costs? |
 | [Weather market pricing](https://github.com/ajarne/weather-market-pricing) | What is a one-degree settlement bucket worth when the forecast is uncertain? |
 | [DriftBandit](https://github.com/ajarne/driftbandit) | When is it worth changing the allocation between strategies? |
